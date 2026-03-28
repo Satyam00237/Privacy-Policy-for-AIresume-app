@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy for AIResume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-gradient: linear-gradient(135deg, #f6f8fb 0%, #e5ebf4 100%);
+            --container-bg: rgba(255, 255, 255, 0.9);
+            --text-main: #2d3748;
+            --text-muted: #4a5568;
+            --accent: #4299e1;
+            --accent-hover: #3182ce;
+            --border-color: rgba(226, 232, 240, 0.8);
+            --shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            line-height: 1.7;
+            margin: 0;
+            padding: 40px 20px;
+            background: var(--bg-gradient);
+            color: var(--text-main);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: var(--container-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            padding: 60px;
+            border-radius: 24px;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(30px) scale(0.98); }
+            100% { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        h1, h2, h3 {
+            color: #1a202c;
+            line-height: 1.3;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 3rem;
+            margin-bottom: 25px;
+            background: linear-gradient(135deg, #2b6cb0, #4299e1);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            font-size: 1.75rem;
+            margin-top: 50px;
+            margin-bottom: 15px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--border-color);
+            position: relative;
+            font-weight: 600;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 60px;
+            height: 2px;
+            background: var(--accent);
+            transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .container:hover h2::after {
+            width: 120px;
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            margin-top: 35px;
+            color: #2b6cb0;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 18px;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        strong {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        ul {
+            margin-bottom: 25px;
+            padding-left: 20px;
+            list-style-type: none;
+        }
+
+        ul li {
+            position: relative;
+            margin-bottom: 12px;
+            padding-left: 30px;
+            color: var(--text-muted);
+            transition: all 0.3s ease;
+        }
+
+        ul li:hover {
+            transform: translateX(6px);
+            color: var(--text-main);
+        }
+
+        ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 10px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--accent);
+            opacity: 0.8;
+            transition: all 0.3s ease;
+        }
+        
+        ul li:hover::before {
+            transform: scale(1.3);
+            background: var(--accent-hover);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 35px 0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            border: 1px solid var(--border-color);
+        }
+
+        th, td {
+            padding: 16px 24px;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: rgba(66, 153, 225, 0.08);
+            font-weight: 600;
+            color: #2b6cb0;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 0.08em;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr {
+            transition: background-color 0.2s ease;
+        }
+
+        tr:hover td {
+            background-color: rgba(247, 250, 252, 0.9);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 25px;
+                border-radius: 16px;
+            }
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 1.5rem; }
+            body { padding: 20px 15px; }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Privacy Policy for AIResume</h1>
+        <p><strong>Last updated:</strong> [Month Day, Year]</p>
+        <p><strong>Developer:</strong> [Your legal name or company name]</p>
+        <p><strong>Contact:</strong> [privacy@AIresume.com]</p>
+        <p><strong>App:</strong> AIResume (Android), package name: com.example.airesume</p>
+
+        <h2>1. Introduction</h2>
+        <p>This Privacy Policy describes how we collect, use, and share information when you use AIResume (“the App”).
+            By using the App, you agree to this policy. If you do not agree, please do not use the App.</p>
+
+        <h2>2. Information the App collects</h2>
+
+        <h3>Account and profile information</h3>
+        <p>When you create an account or sign in, we use Google Firebase Authentication to process your credentials.
+            This typically includes:</p>
+        <ul>
+            <li>Email address</li>
+            <li>Password (stored and handled by Firebase; we do not receive your password in plain text)</li>
+            <li>Optional display name and profile photo if you add them in the App (processed through Firebase
+                Authentication profile updates)</li>
+        </ul>
+
+        <h3>Content you provide for resume analysis</h3>
+        <p>To provide core features, you may provide:</p>
+        <ul>
+            <li>Resume text (including text extracted from PDF files you select on your device)</li>
+            <li>Job descriptions or similar text you enter</li>
+            <li>Derived outputs such as scores, missing skills summaries, and recommendations</li>
+        </ul>
+
+        <h3>Saved analysis (optional)</h3>
+        <p>If you choose to save an analysis, we store related information (for example: score, missing skills text,
+            recommendations, timestamp, and an identifier linking the record to your account) in Google Cloud Firestore.
+        </p>
+
+        <h3>Technical / usage data</h3>
+        <p>Like most mobile apps that use internet services, connected providers may automatically process certain
+            technical information (for example device or connection metadata) according to their own privacy policies.
+            The App requests network access to communicate with these services.</p>
+
+        <h3>Local processing</h3>
+        <p>PDF text may be read on your device before analysis. Some analysis may run entirely on the device using
+            built-in logic when an AI service is not used.</p>
+
+        <h2>3. How we use your information</h2>
+        <p>We use the information above to:</p>
+        <ul>
+            <li>Create and manage your account</li>
+            <li>Analyze your resume against job-related text you provide</li>
+            <li>Show results and recommendations inside the App</li>
+            <li>Optionally store saved analyses associated with your account</li>
+            <li>Maintain, secure, and improve the App</li>
+        </ul>
+        <p>We do not sell your personal information.</p>
+
+        <h2>4. Third-party services and AI processing</h2>
+        <p>The App relies on services provided by Google and related APIs. Depending on your build configuration and
+            features enabled:</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Service</th>
+                    <th>Purpose</th>
+                    <th>Provider privacy information</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Firebase Authentication</td>
+                    <td>Sign-up, sign-in, profile fields</td>
+                    <td>Google Privacy Policy</td>
+                </tr>
+                <tr>
+                    <td>Cloud Firestore</td>
+                    <td>Storing saved analyses linked to your account</td>
+                    <td>Google Cloud / Firebase terms & privacy</td>
+                </tr>
+                <tr>
+                    <td>Google AI (Gemini) API (when enabled)</td>
+                    <td>Sending resume and job description text to generate AI-powered insights</td>
+                    <td>Google AI / Gemini terms</td>
+                </tr>
+            </tbody>
+        </table>
+        <p>When Gemini (or similar) is used, resume content and job description text are transmitted from the device to
+            Google’s servers for processing. You should not submit information you are not allowed to share.</p>
+        <p>If the AI path is not used, analysis may be performed with on-device logic only; in that case, that portion
+            of your content is not sent to the Gemini API for that session.</p>
+
+        <h2>5. Data retention and deletion</h2>
+        <p><strong>Firestore:</strong> Saved analyses remain until you ask us to delete them or we delete them as part
+            of account or service maintenance, subject to our technical ability and legal obligations.</p>
+        <p><strong>Firebase Authentication:</strong> Account data is managed through Firebase. You may request account
+            deletion by contacting us at [privacy@AIresume.com] and we will assist as required by applicable law.</p>
+        <p><strong>Local device:</strong> The App may keep data in local app storage as designed; uninstalling the App
+            may remove local data depending on your device.</p>
+
+        <h2>6. Security</h2>
+        <p>We use industry-standard practices through our service providers (such as encryption in transit where
+            supported). No method of transmission or storage is 100% secure.</p>
+
+        <h2>7. Children’s privacy</h2>
+        <p>The App is not intended for children under 13. We do not knowingly collect personal information from
+            children. If you believe we have, contact us and we will delete it.</p>
+
+        <h2>8. International users</h2>
+        <p>If you use the App from outside India, your information may be processed in countries where our service
+            providers operate, including the United States and other regions where Google maintains infrastructure.</p>
+
+        <h2>9. Your rights</h2>
+        <p>Depending on where you live, you may have rights to access, correct, delete, or restrict processing of your
+            personal data, or to object to certain processing. Contact [privacy@AIresume.com] to exercise these rights.
+            We may need to verify your identity before responding.</p>
+
+        <h2>10. Changes to this policy</h2>
+        <p>We may update this Privacy Policy from time to time. We will post the new “Last updated” date at the top.
+            Continued use of the App after changes means you accept the updated policy where permitted by law.</p>
+
+        <h2>11. Contact</h2>
+        <p>For privacy questions: [privacy@AIresume.com]</p>
+    </div>
+</body>
+
+</html>
